@@ -1,0 +1,287 @@
+export const BUSINESS = {
+  name: "Dharvika Tours & Travels",
+  tagline: "Premium Taxi & Travel Services in Indore",
+  phone: "+91 7777888081",
+  phoneRaw: "917777888081",
+  email: "dharvikatravels@gmail.com",
+  instagram: "@dharvikatravels",
+  address: {
+    line1: "Office 508A, Vibrant Tower",
+    line2: "AB Road, Behind Anand Nissan",
+    area: "Manorama Ganj",
+    city: "Indore",
+    state: "Madhya Pradesh",
+    pin: "452010",
+    full: "Office 508A, Vibrant Tower, AB Road, Behind Anand Nissan, Manorama Ganj, Indore, Madhya Pradesh 452010",
+  },
+  whatsappBase: "https://wa.me/917777888081",
+} as const;
+
+export const WHATSAPP_MESSAGES = {
+  default: "Hello! I want to book a taxi with Dharvika Tours & Travels.",
+  airport: "Hello! I need airport pick/drop taxi service in Indore.",
+  ujjain: "Hello! I want to book Indore to Ujjain taxi. Please share fare details.",
+  omkareshwar: "Hello! I want to book Indore to Omkareshwar taxi. Please share fare.",
+  mahakal: "Hello! I want to book Mahakal Darshan taxi from Indore.",
+  corporate: "Hello! I'm interested in corporate travel services.",
+  fleet: (vehicle: string) => `Hello! I want to book a ${vehicle} for my trip. Please share details.`,
+  route: (from: string, to: string) => `Hello! I want to book taxi from ${from} to ${to}. Please share fare.`,
+} as const;
+
+export const FLEET = [
+  {
+    id: "baleno",
+    name: "Baleno",
+    category: "Sedan",
+    passengers: 4,
+    luggage: 2,
+    comfort: "Standard",
+    uses: ["City Rides", "Airport Drops", "Short Trips"],
+    emoji: "🚗",
+    color: "#3b82f6",
+  },
+  {
+    id: "dzire",
+    name: "Dzire",
+    category: "Sedan",
+    passengers: 4,
+    luggage: 2,
+    comfort: "Standard",
+    uses: ["City Rides", "Outstation", "Airport"],
+    emoji: "🚗",
+    color: "#6366f1",
+  },
+  {
+    id: "ciaz",
+    name: "Ciaz",
+    category: "Premium Sedan",
+    passengers: 4,
+    luggage: 3,
+    comfort: "Premium",
+    uses: ["Corporate", "Airport", "Long Routes"],
+    emoji: "🚘",
+    color: "#8b5cf6",
+  },
+  {
+    id: "i20",
+    name: "i20",
+    category: "Hatchback",
+    passengers: 4,
+    luggage: 2,
+    comfort: "Standard",
+    uses: ["City Rides", "Short Trips"],
+    emoji: "🚗",
+    color: "#06b6d4",
+  },
+  {
+    id: "ertiga",
+    name: "Ertiga",
+    category: "MPV",
+    passengers: 6,
+    luggage: 3,
+    comfort: "Comfortable",
+    uses: ["Family Trips", "Group Travel", "Outstation"],
+    emoji: "🚐",
+    color: "#10b981",
+  },
+  {
+    id: "innova",
+    name: "Innova",
+    category: "SUV",
+    passengers: 7,
+    luggage: 4,
+    comfort: "Premium",
+    uses: ["Family Tours", "Corporate", "Outstation"],
+    emoji: "🚙",
+    color: "#f59e0b",
+  },
+  {
+    id: "innova-crysta",
+    name: "Innova Crysta",
+    category: "Premium SUV",
+    passengers: 7,
+    luggage: 4,
+    comfort: "Luxury",
+    uses: ["Corporate VIP", "Wedding", "Premium Outstation"],
+    emoji: "🚙",
+    color: "#D94A4A",
+    featured: true,
+  },
+  {
+    id: "fortuner",
+    name: "Fortuner",
+    category: "Luxury SUV",
+    passengers: 7,
+    luggage: 4,
+    comfort: "Luxury",
+    uses: ["VIP Transfer", "Corporate", "Wedding"],
+    emoji: "🏎️",
+    color: "#D94A4A",
+    featured: true,
+  },
+  {
+    id: "urbania",
+    name: "Urbania",
+    category: "Luxury Van",
+    passengers: 13,
+    luggage: 6,
+    comfort: "Luxury",
+    uses: ["Corporate Groups", "Wedding Party", "Events"],
+    emoji: "🚌",
+    color: "#D94A4A",
+    featured: true,
+  },
+  {
+    id: "tempo-traveller",
+    name: "Tempo Traveller",
+    category: "Mini Bus",
+    passengers: 17,
+    luggage: 8,
+    comfort: "Comfortable",
+    uses: ["Group Tours", "School Trips", "Pilgrimages"],
+    emoji: "🚌",
+    color: "#14b8a6",
+  },
+] as const;
+
+export const ROUTES = [
+  { from: "Indore", to: "Ujjain", slug: "indore-to-ujjain", distance: "55 km", time: "1.5 hrs", fare: "₹1,200" },
+  { from: "Indore", to: "Omkareshwar", slug: "indore-to-omkareshwar", distance: "80 km", time: "2 hrs", fare: "₹1,600" },
+  { from: "Indore", to: "Maheshwar", slug: "indore-to-maheshwar", distance: "90 km", time: "2.5 hrs", fare: "₹1,800" },
+  { from: "Indore", to: "Mandu", slug: "indore-to-mandu", distance: "100 km", time: "2.5 hrs", fare: "₹2,000" },
+  { from: "Indore", to: "Pachmarhi", slug: "indore-to-pachmarhi", distance: "250 km", time: "5 hrs", fare: "₹4,500" },
+  { from: "Indore", to: "Bhopal", slug: "indore-to-bhopal", distance: "190 km", time: "3.5 hrs", fare: "₹3,500" },
+  { from: "Indore", to: "Gwalior", slug: "indore-to-gwalior", distance: "430 km", time: "7 hrs", fare: "₹7,500" },
+  { from: "Indore", to: "Ratlam", slug: "indore-to-ratlam", distance: "130 km", time: "2.5 hrs", fare: "₹2,500" },
+  { from: "Indore", to: "Dewas", slug: "indore-to-dewas", distance: "35 km", time: "45 mins", fare: "₹800" },
+  { from: "Indore", to: "Khandwa", slug: "indore-to-khandwa", distance: "130 km", time: "2.5 hrs", fare: "₹2,500" },
+  { from: "Indore", to: "Khargone", slug: "indore-to-khargone", distance: "115 km", time: "2.5 hrs", fare: "₹2,200" },
+  { from: "Indore", to: "Burhanpur", slug: "indore-to-burhanpur", distance: "170 km", time: "3.5 hrs", fare: "₹3,200" },
+  { from: "Indore", to: "Jabalpur", slug: "indore-to-jabalpur", distance: "340 km", time: "6 hrs", fare: "₹6,000" },
+  { from: "Indore", to: "Chhindwara", slug: "indore-to-chhindwara", distance: "280 km", time: "5.5 hrs", fare: "₹5,500" },
+] as const;
+
+export const SERVICES = [
+  { id: "airport", icon: "✈️", title: "Airport Transfer", desc: "Punctual pickup & drop to Devi Ahilya Airport. Flight tracking included.", cta: "Book Airport Taxi" },
+  { id: "railway", icon: "🚉", title: "Railway Station", desc: "Pick up and drop at all Indore railway stations. Never miss your train.", cta: "Book Now" },
+  { id: "city-tour", icon: "🏙️", title: "City Tours", desc: "Explore Rajwada, 56 Dukan, Sarafa, Kanch Mandir and more with comfort.", cta: "Book City Tour" },
+  { id: "corporate", icon: "💼", title: "Corporate Travel", desc: "Premium vehicles, professional drivers for your business needs.", cta: "Corporate Enquiry" },
+  { id: "wedding", icon: "💒", title: "Wedding Cars", desc: "Make your special day memorable with our premium wedding fleet.", cta: "Wedding Booking" },
+  { id: "outstation", icon: "🗺️", title: "Outstation Taxi", desc: "Comfortable journeys to Ujjain, Omkareshwar, Bhopal, and beyond.", cta: "Book Outstation" },
+  { id: "hourly", icon: "⏱️", title: "Hourly Rental", desc: "Flexible hourly car hire for shopping, meetings, or local errands.", cta: "Hourly Booking" },
+  { id: "tempo", icon: "🚌", title: "Tempo Traveller", desc: "17-seater for group tours, school trips, corporate outings.", cta: "Group Booking" },
+  { id: "school", icon: "🎒", title: "School Transport", desc: "Safe, reliable school and college transportation.", cta: "School Enquiry" },
+  { id: "event", icon: "🎉", title: "Event Transport", desc: "Event, concert, and conference transportation for groups.", cta: "Event Booking" },
+  { id: "chauffeur", icon: "👔", title: "Personal Chauffeur", desc: "Professional personal chauffeur service for executives.", cta: "Hire Chauffeur" },
+  { id: "courier", icon: "📦", title: "Courier & Delivery", desc: "Reliable document and parcel delivery across Indore.", cta: "Delivery Enquiry" },
+] as const;
+
+export const STATS = [
+  { value: 5000, suffix: "+", label: "Trips Completed", icon: "🚗" },
+  { value: 4.9, suffix: "★", label: "Google Rating", icon: "⭐" },
+  { value: 24, suffix: "/7", label: "Support Available", icon: "📞" },
+  { value: 500, suffix: "+", label: "Happy Clients", icon: "😊" },
+] as const;
+
+export const FAQS = [
+  {
+    q: "What is the taxi fare from Indore to Ujjain?",
+    a: "The one-way taxi fare from Indore to Ujjain starts from ₹1,200 for a sedan. For Innova or premium SUV, the fare starts from ₹1,800. Contact us on WhatsApp for exact fare based on vehicle type and travel date.",
+  },
+  {
+    q: "Do you provide airport pickup in Indore?",
+    a: "Yes, we provide 24x7 airport pickup and drop service at Devi Ahilya Bai Holkar Airport (IDR), Indore. We track your flight and adjust pickup time if there are delays. No extra charge for flight delays.",
+  },
+  {
+    q: "How to book a taxi in Indore for outstation travel?",
+    a: "You can book instantly by WhatsApp at +91 7777888081 or by calling us. Share your pickup location, destination, date & time, and preferred vehicle. We confirm within minutes.",
+  },
+  {
+    q: "Do you offer Innova Crysta rental in Indore?",
+    a: "Yes, Innova Crysta is available for outstation trips, corporate travel, and local rentals. It accommodates 7 passengers comfortably with ample luggage space.",
+  },
+  {
+    q: "Can I hire a Tempo Traveller in Indore?",
+    a: "Yes, we offer 17-seater Tempo Traveller rental in Indore for group tours, school picnics, corporate events, and pilgrimages. It's fully AC with luggage space.",
+  },
+  {
+    q: "What is the fare for Indore to Omkareshwar taxi?",
+    a: "Indore to Omkareshwar taxi starts at ₹1,600 for a sedan (one-way). Distance is approx 80 km and travel time is around 2 hours. Contact us for exact fare.",
+  },
+  {
+    q: "Do you provide Mahakal taxi packages from Indore?",
+    a: "Yes! We offer dedicated Mahakal Darshan packages including pickup from Indore, Bhasma Aarti arrangements, Mahakaleshwar Temple darshan, and return. Packages start from ₹1,200.",
+  },
+  {
+    q: "Is night travel available?",
+    a: "Yes, we operate 24x7 including night travel. Our drivers are verified, trained, and experienced in night driving. Safety is our priority.",
+  },
+  {
+    q: "What payment methods do you accept?",
+    a: "We accept cash, UPI (GPay, PhonePe, Paytm), bank transfer, and credit/debit cards. No extra charge for digital payments.",
+  },
+  {
+    q: "What is your cancellation policy?",
+    a: "Free cancellation up to 4 hours before trip. Cancellations within 4 hours may attract a nominal fee. Contact us immediately if plans change.",
+  },
+  {
+    q: "Do you offer Urbania rental in Indore?",
+    a: "Yes, Urbania luxury van is available for corporate groups, wedding parties, and events. It seats 13-17 passengers in luxury comfort.",
+  },
+  {
+    q: "Do you provide wedding car rental in Indore?",
+    a: "Yes, we offer premium wedding car service including Innova Crysta, Fortuner, and luxury vehicles. Contact us for wedding packages.",
+  },
+  {
+    q: "What is the fare for Indore to Bhopal taxi?",
+    a: "Indore to Bhopal taxi starts from ₹3,500 for a sedan. Distance is 190 km and travel time is approximately 3.5 hours. Contact for exact fare.",
+  },
+  {
+    q: "Do you provide corporate travel in Indore?",
+    a: "Yes, we serve many corporate clients in Indore. We offer monthly packages, dedicated vehicles, and professional drivers for office travel needs.",
+  },
+  {
+    q: "Can I book a Fortuner in Indore?",
+    a: "Yes, Fortuner is available for VIP transfers, corporate travel, and premium outstation trips. 7 passengers, luxury comfort.",
+  },
+  {
+    q: "What is the best way to contact Dharvika Travels?",
+    a: "Fastest response via WhatsApp: +91 7777888081. You can also call us at the same number. We respond within minutes.",
+  },
+  {
+    q: "Do you have daily car rental in Indore?",
+    a: "Yes, we offer full-day car rental with driver starting from ₹1,500. Includes 80 km/day. Contact us for packages.",
+  },
+  {
+    q: "Is driver included in the rental?",
+    a: "Yes, all our vehicles come with a professional verified driver. We do not offer self-drive rentals.",
+  },
+  {
+    q: "Do you serve Maheshwar and Mandu trips?",
+    a: "Yes! Indore to Maheshwar is approximately 90 km and Mandu is about 100 km. Both are popular day trips from Indore. We offer special packages.",
+  },
+  {
+    q: "What are your operating hours?",
+    a: "We operate 24 hours, 7 days a week, 365 days a year. Call or WhatsApp anytime for bookings.",
+  },
+  {
+    q: "Do you offer Indore to Pachmarhi taxi?",
+    a: "Yes, Indore to Pachmarhi taxi is available. Distance is approx 250 km (5 hours). Sedan fare starts from ₹4,500.",
+  },
+  {
+    q: "Do you arrange Bhasma Aarti entry in Ujjain?",
+    a: "We can guide you on the Bhasma Aarti booking process at Mahakaleshwar Temple. Our drivers are familiar with Ujjain and can help with temple arrangements.",
+  },
+  {
+    q: "Are your vehicles sanitized?",
+    a: "Yes, all vehicles are regularly sanitized and cleaned before every trip. Passenger comfort and hygiene are our priority.",
+  },
+  {
+    q: "Do you cover school & college transport?",
+    a: "Yes, we provide safe and timely school and college transportation contracts in Indore. Contact for monthly packages.",
+  },
+  {
+    q: "How many passengers can a Tempo Traveller carry?",
+    a: "Our Tempo Traveller accommodates 17 passengers with luggage space. It's AC, comfortable, and ideal for group tours and pilgrimages.",
+  },
+] as const;
