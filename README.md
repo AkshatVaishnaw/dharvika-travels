@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dharvika Tours & Travels — Premium Taxi Website
 
-## Getting Started
+World-class transportation platform for Dharvika Tours & Travels, Indore's premium taxi service.
 
-First, run the development server:
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Framework | Next.js 15 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| Animation | Framer Motion |
+| Icons | Lucide React |
+| Font | Inter (Google Fonts) |
+| SEO | Next.js Metadata API + JSON-LD Schema |
+| Analytics | Google Tag Manager + Meta Pixel |
+
+## Business Details
+
+- **Phone / WhatsApp:** +91 7777888081
+- **Email:** dharvikatravels@gmail.com
+- **Address:** Office 508A, Vibrant Tower, AB Road, Indore, MP 452010
+- **Instagram:** @dharvikatravels
+
+## Quick Start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # production build
+npm run start      # start production server
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Pages (27 total)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Route | Description |
+|-------|-------------|
+| `/` | Homepage — hero, fleet, booking, destinations, pricing, FAQ |
+| `/about` | About Dharvika |
+| `/services` | All 12 services |
+| `/fleet` | 10-vehicle fleet showcase |
+| `/routes` | All 14 outstation routes listing |
+| `/routes/[slug]` | 14 individual route pages with FAQ + service schema |
+| `/contact` | Contact info + Google Maps embed |
+| `/faq` | 25 FAQs with FAQPage schema |
+| `/sitemap.xml` | Auto-generated sitemap |
+| `/robots.txt` | Auto-generated robots |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Key Features
 
-## Learn More
+- Cinematic SVG hero: logo reveal → vehicle enters → headlights illuminate → content fades in
+- **Choose Your Ride** — swipeable carousel, vehicle animates onto screen as if arriving for pickup
+- **Interactive Booking Journey** — 3-step flow with animated SVG route line and moving vehicle dot
+- Destination sections: Mahakal Darshan, Omkareshwar, Airport Transfer, Indore City Tour
+- WhatsApp-first CTAs in every section, floating buttons, sticky mobile footer
+- 14 outstation route pages with JSON-LD FAQ + Service schema for local SEO
+- Organization schema in root layout for GEO/AEO optimization
+- 27 statically pre-rendered pages — fast loading everywhere
 
-To learn more about Next.js, take a look at the following resources:
+## Environment Variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Copy `.env.example` to `.env.local` and fill in your values:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```env
+NEXT_PUBLIC_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+NEXT_PUBLIC_GTM_ID=GTM-XXXXXXX
+NEXT_PUBLIC_META_PIXEL_ID=XXXXXXXXXXXXXXXXX
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY=your-key
+```
 
-## Deploy on Vercel
+## Git Workflow
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+main          ← production-ready tagged releases
+development   ← active development, PRs merge here first
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for Vercel, VPS, and custom domain setup.
