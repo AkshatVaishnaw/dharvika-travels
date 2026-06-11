@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { MapPin, Navigation, Clock, Gauge, MessageCircle, Phone, ArrowRight } from "lucide-react";
 import { ROUTES, FLEET, WHATSAPP_MESSAGES } from "@/lib/constants";
@@ -12,9 +12,7 @@ export default function BookingJourney() {
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [selectedRoute, setSelectedRoute] = useState<typeof ROUTES[number] | null>(null);
   const [selectedVehicle, setSelectedVehicle] = useState<typeof VEHICLE_TYPES[number] | null>(null);
-  const [animating, setAnimating] = useState(false);
   const [vehiclePos, setVehiclePos] = useState(0);
-  const lineRef = useRef<SVGPathElement>(null);
 
   useEffect(() => {
     if (step === 3) {
@@ -31,14 +29,12 @@ export default function BookingJourney() {
 
   function selectRoute(route: typeof ROUTES[number]) {
     setSelectedRoute(route);
-    setAnimating(true);
-    setTimeout(() => { setStep(2); setAnimating(false); }, 300);
+    setStep(2);
   }
 
   function selectVehicle(v: typeof VEHICLE_TYPES[number]) {
     setSelectedVehicle(v);
-    setAnimating(true);
-    setTimeout(() => { setStep(3); setAnimating(false); }, 300);
+    setStep(3);
   }
 
   function reset() {

@@ -31,7 +31,7 @@ export default function OfficeTrustSection() {
               A Real Office.<br />Real People.<br /><span className="gradient-text">Real Trust.</span>
             </motion.h2>
             <motion.p initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="text-[#B0B0B0] text-lg mb-6 leading-relaxed">
-              Dharvika Tours & Travels is a registered transportation company operating from Indore. We're not an app — we're a team of professionals committed to your comfortable and safe journey.
+              Dharvika Tours &amp; Travels is a registered transportation company operating from Indore. We&apos;re not an app — we&apos;re a team of professionals committed to your comfortable and safe journey.
             </motion.p>
 
             {/* Contact details */}

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Phone, MessageCircle, Mail, MapPin, Instagram, Clock } from "lucide-react";
+import { Phone, MessageCircle, Mail, MapPin, Clock } from "lucide-react";
 import { BUSINESS } from "@/lib/constants";
 import { getWhatsAppUrl, getCallUrl } from "@/lib/utils";
 
@@ -91,7 +91,7 @@ export default function ContactPage() {
               className="flex items-start gap-4 card-premium rounded-xl p-5 hover:border-pink-500/30 transition-all"
             >
               <div className="w-12 h-12 rounded-xl bg-pink-500/10 flex items-center justify-center shrink-0">
-                <Instagram size={20} className="text-pink-400" />
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-pink-400"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
               </div>
               <div>
                 <div className="text-[#B0B0B0] text-xs uppercase tracking-widest mb-0.5">Instagram</div>
@@ -118,7 +118,7 @@ export default function ContactPage() {
 
             <div className="gradient-border rounded-2xl p-6 text-center">
               <div className="text-white text-xl font-bold mb-2">Book Instantly</div>
-              <p className="text-[#B0B0B0] text-sm mb-5">Tell us your destination and we'll confirm your ride in minutes.</p>
+              <p className="text-[#B0B0B0] text-sm mb-5">Tell us your destination and we&apos;ll confirm your ride in minutes.</p>
               <div className="space-y-3">
                 <a
                   href={getWhatsAppUrl("Hello! I want to book a taxi.")}

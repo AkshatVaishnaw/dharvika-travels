@@ -95,7 +95,7 @@ export default function FAQSection() {
           viewport={{ once: true }}
           className="mt-10 text-center"
         >
-          <p className="text-[#B0B0B0] mb-4">Still have questions? We're here 24/7.</p>
+          <p className="text-[#B0B0B0] mb-4">Still have questions? We&apos;re here 24/7.</p>
           <a
             href={getWhatsAppUrl("Hello! I have a question about Dharvika Tours & Travels.")}
             target="_blank"

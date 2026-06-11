@@ -9,7 +9,7 @@ export default function NotFound() {
         <div className="text-[#D94A4A] text-8xl font-extrabold mb-4">404</div>
         <h1 className="text-white text-3xl font-bold mb-3">Page Not Found</h1>
         <p className="text-[#B0B0B0] mb-8 max-w-sm mx-auto">
-          The page you're looking for doesn't exist. But your taxi is still ready!
+          The page you&apos;re looking for doesn&apos;t exist. But your taxi is still ready!
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link href="/" className="flex items-center justify-center gap-2 px-6 py-3 rounded-xl btn-primary font-semibold">

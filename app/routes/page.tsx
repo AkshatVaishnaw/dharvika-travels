@@ -53,7 +53,7 @@ export default function RoutesPage() {
         </div>
 
         <div className="mt-10 text-center">
-          <p className="text-[#B0B0B0] mb-4">Don't see your route? We cover all destinations.</p>
+          <p className="text-[#B0B0B0] mb-4">Don&apos;t see your route? We cover all destinations.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a href={getWhatsAppUrl("Hello! I need a custom route taxi.")} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 px-6 py-3 rounded-xl btn-whatsapp font-semibold">
               <MessageCircle size={18} />Get Custom Route Quote

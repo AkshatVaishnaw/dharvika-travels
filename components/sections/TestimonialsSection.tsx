@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
               className="gradient-border rounded-3xl p-8 sm:p-10"
             >
               <Quote size={40} className="text-[#D94A4A]/30 mb-4" />
-              <p className="text-white text-lg leading-relaxed mb-6">"{REVIEWS[current].text}"</p>
+              <p className="text-white text-lg leading-relaxed mb-6">&ldquo;{REVIEWS[current].text}&rdquo;</p>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-full bg-[#D94A4A]/20 flex items-center justify-center text-[#D94A4A] font-bold text-lg">
@@ -104,7 +104,7 @@ export default function TestimonialsSection() {
                   <Star key={j} size={12} className="text-[#D94A4A] fill-[#D94A4A]" />
                 ))}
               </div>
-              <p className="text-[#B0B0B0] text-sm leading-relaxed mb-3 line-clamp-3">"{review.text}"</p>
+              <p className="text-[#B0B0B0] text-sm leading-relaxed mb-3 line-clamp-3">&ldquo;{review.text}&rdquo;</p>
               <div className="flex items-center gap-2">
                 <div className="w-7 h-7 rounded-full bg-[#D94A4A]/20 flex items-center justify-center text-[#D94A4A] text-xs font-bold">
                   {review.name[0]}

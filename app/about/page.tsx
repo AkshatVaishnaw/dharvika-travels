@@ -18,7 +18,7 @@ export default function AboutPage() {
             <Shield size={14} />About Us
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4">
-            Indore's Most Trusted<br /><span className="gradient-text">Taxi Service</span>
+            Indore&apos;s Most Trusted<br /><span className="gradient-text">Taxi Service</span>
           </h1>
           <p className="text-[#B0B0B0] text-lg max-w-2xl mx-auto">
             Dharvika Tours & Travels was founded with a single mission — to provide premium, reliable, and safe transportation across Madhya Pradesh.
@@ -55,7 +55,7 @@ export default function AboutPage() {
 
         {/* Contact */}
         <div className="gradient-border rounded-2xl p-8 text-center">
-          <h3 className="text-white text-2xl font-bold mb-2">Let's Travel Together</h3>
+          <h3 className="text-white text-2xl font-bold mb-2">Let&apos;s Travel Together</h3>
           <p className="text-[#B0B0B0] mb-6">Reach out for bookings, quotes, or any enquiry. We respond immediately.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href={getWhatsAppUrl("Hello! I want to know more about Dharvika Travels.")} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl btn-whatsapp font-semibold">

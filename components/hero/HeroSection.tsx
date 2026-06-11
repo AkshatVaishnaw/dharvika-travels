@@ -17,10 +17,8 @@ export default function HeroSection() {
   const headlightRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const [phase, setPhase] = useState<"loading" | "vehicle" | "content">("loading");
-  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
     // Phase 1: Logo → Phase 2: Vehicle enters → Phase 3: Content
     const t1 = setTimeout(() => setPhase("vehicle"), 600);
     const t2 = setTimeout(() => setPhase("content"), 2000);
@@ -243,7 +241,7 @@ export default function HeroSection() {
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full badge-accent mb-6"
               >
                 <span className="w-2 h-2 rounded-full bg-[#D94A4A] animate-pulse" />
-                <span>Indore's Most Trusted Taxi Service</span>
+                <span>Indore&apos;s Most Trusted Taxi Service</span>
               </motion.div>
 
               {/* Headline */}

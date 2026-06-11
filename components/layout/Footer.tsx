@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, MessageCircle, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { BUSINESS, ROUTES, SERVICES } from "@/lib/constants";
 import { getWhatsAppUrl, getCallUrl } from "@/lib/utils";
 
@@ -66,7 +66,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-[#B0B0B0] hover:text-white transition-colors text-sm"
               >
-                <Instagram size={15} className="text-[#D94A4A]" />
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-[#D94A4A]"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                 {BUSINESS.instagram}
               </a>
               <div className="flex items-start gap-2 text-[#B0B0B0] text-sm">
